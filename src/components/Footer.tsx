@@ -58,15 +58,15 @@ export default function Footer({ lang = "en" }: FooterProps) {
       social: (
         <>
           1% of profits donated to{" "}
-          <strong className="text-white">Ehsan Platform (منصة إحسان)</strong>
+          <strong className="text-white">Ehsan Platform</strong>
         </>
       ),
       colSolutions: "Solutions",
       solutionsList: [
-        { name: "Tahseen Education (منصة تحسين التعليمية)", href: "https://edutahseen.com" },
-        { name: "Qudurat Platform (منصة قدرات)", href: "https://edutahseen.com/qudurat" },
-        { name: "Tahsili Platform (منصة تحصيلي)", href: "https://edutahseen.com/tahsili" },
-        { name: "Bawsalati Assessment (منصة بوصلتي)", href: "https://edutahseen.com/busalati" },
+        { name: "Tahseen Education", href: "https://edutahseen.com" },
+        { name: "Qudurat Platform", href: "https://edutahseen.com/qudurat" },
+        { name: "Tahsili Platform", href: "https://edutahseen.com/tahsili" },
+        { name: "Bawsalati Assessment", href: "https://edutahseen.com/busalati" },
         { name: "AI Agents & Consulting", href: `${homePrefix}/#services` },
         { name: "Workflow Automation", href: `${homePrefix}/#services` },
       ],

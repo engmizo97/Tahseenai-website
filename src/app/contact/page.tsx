@@ -468,7 +468,7 @@ export default function ContactPage() {
                   </>
                 ) : (
                   <>
-                    We proudly donate <strong className="text-white">1% of all revenue</strong> to the <strong className="text-[#008688]">Ehsan Platform (منصة إحسان)</strong> to support social development across Saudi Arabia.
+                    We proudly donate <strong className="text-white">1% of all revenue</strong> to the <strong className="text-[#008688]">Ehsan Platform</strong> to support social development across Saudi Arabia.
                   </>
                 )}
               </p>
