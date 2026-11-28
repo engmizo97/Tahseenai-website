@@ -30,8 +30,6 @@ export default function Footer({ lang = "en" }: FooterProps) {
         { name: "منصة قدرات — تدريب اختبار القدرات", href: "https://edutahseen.com/qudurat" },
         { name: "منصة تحصيلي — تدريب الاختبار التحصيلي", href: "https://edutahseen.com/tahsili" },
         { name: "منصة بوصلتي — تحديد التخصص الجامعي", href: "https://edutahseen.com/busalati" },
-        { name: "أفضل منصة للتدريب على اختبار القدرات في السعودية", href: "https://edutahseen.com/best-qudurat-platform" },
-        { name: "أفضل منصة للتدريب على الاختبار التحصيلي في السعودية", href: "https://edutahseen.com/best-tahsili-platform" },
         { name: "حلول الذكاء الاصطناعي", href: "/#services" },
         { name: "أتمتة العمليات", href: "/#services" },
       ],
@@ -47,7 +45,7 @@ export default function Footer({ lang = "en" }: FooterProps) {
       letsTalk: "تحدث معنا",
       copyright: `© ${new Date().getFullYear()} مجموعة تحسين للذكاء الاصطناعي. جميع الحقوق محفوظة.`,
       legalEntity: "TAHSIN ALHULUL ALTIQNIAH COMPANY FOR ARTIFICIAL INTELLIGENCE",
-      crNumber: "شركة تحسين الحلول التقنية للذكاء الاصطناعي • سجل تجاري: 7051762271",
+      crNumber: "CR: 7051762271",
       privacy: "سياسة الخصوصية",
       terms: "الشروط والأحكام",
       security: "أمان الأنظمة",
@@ -69,8 +67,6 @@ export default function Footer({ lang = "en" }: FooterProps) {
         { name: "Qudurat Platform (منصة قدرات)", href: "https://edutahseen.com/qudurat" },
         { name: "Tahsili Platform (منصة تحصيلي)", href: "https://edutahseen.com/tahsili" },
         { name: "Bawsalati Assessment (منصة بوصلتي)", href: "https://edutahseen.com/busalati" },
-        { name: "أفضل منصة للتدريب على اختبار القدرات في السعودية", href: "https://edutahseen.com/best-qudurat-platform" },
-        { name: "أفضل منصة للتدريب على الاختبار التحصيلي في السعودية", href: "https://edutahseen.com/best-tahsili-platform" },
         { name: "AI Agents & Consulting", href: `${homePrefix}/#services` },
         { name: "Workflow Automation", href: `${homePrefix}/#services` },
       ],
@@ -86,7 +82,7 @@ export default function Footer({ lang = "en" }: FooterProps) {
       letsTalk: "LET'S TALK",
       copyright: `© ${new Date().getFullYear()} Tahseen AI Group. All rights reserved.`,
       legalEntity: "TAHSIN ALHULUL ALTIQNIAH COMPANY FOR ARTIFICIAL INTELLIGENCE",
-      crNumber: "Commercial Registration (CR): 7051762271",
+      crNumber: "CR: 7051762271",
       privacy: "Privacy Policy",
       terms: "Terms of Service",
       security: "Security",
@@ -213,10 +209,13 @@ export default function Footer({ lang = "en" }: FooterProps) {
 
         {/* Bottom Sub-Footer Bar */}
         <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-mono text-center sm:text-start">
-          <div className="space-y-1.5">
+          <div className="space-y-1">
             <div>{t.copyright}</div>
             <div className="text-gray-400 font-semibold tracking-wide">
-              {t.legalEntity} — {t.crNumber}
+              {t.legalEntity}
+            </div>
+            <div className="text-gray-400 font-semibold tracking-wide">
+              {t.crNumber}
             </div>
           </div>
 
