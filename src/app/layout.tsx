@@ -38,7 +38,8 @@ export default function RootLayout({
               "@type": "Organization",
               "@id": "https://tahseenai.com/#organization",
               "name": "شركة تحسين الحلول التقنية للذكاء الاصطناعي",
-              "alternateName": ["Tahseen AI", "تحسين للذكاء الاصطناعي", "منصة تحسين التعليمية", "تحسين التعليمية"],
+              "legalName": "TAHSIN ALHULUL ALTIQNIAH COMPANY FOR ARTIFICIAL INTELLIGENCE",
+              "alternateName": ["TAHSIN ALHULUL ALTIQNIAH COMPANY FOR ARTIFICIAL INTELLIGENCE", "Tahseen AI", "تحسين للذكاء الاصطناعي", "منصة تحسين التعليمية", "تحسين التعليمية"],
               "url": "https://tahseenai.com",
               "identifier": {
                 "@type": "PropertyValue",

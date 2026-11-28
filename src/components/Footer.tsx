@@ -46,6 +46,8 @@ export default function Footer({ lang = "en" }: FooterProps) {
       emailLabel: "البريد الإلكتروني",
       letsTalk: "تحدث معنا",
       copyright: `© ${new Date().getFullYear()} مجموعة تحسين للذكاء الاصطناعي. جميع الحقوق محفوظة.`,
+      legalEntity: "TAHSIN ALHULUL ALTIQNIAH COMPANY FOR ARTIFICIAL INTELLIGENCE",
+      crNumber: "شركة تحسين الحلول التقنية للذكاء الاصطناعي • سجل تجاري: 7051762271",
       privacy: "سياسة الخصوصية",
       terms: "الشروط والأحكام",
       security: "أمان الأنظمة",
@@ -83,6 +85,8 @@ export default function Footer({ lang = "en" }: FooterProps) {
       emailLabel: "Email",
       letsTalk: "LET'S TALK",
       copyright: `© ${new Date().getFullYear()} Tahseen AI Group. All rights reserved.`,
+      legalEntity: "TAHSIN ALHULUL ALTIQNIAH COMPANY FOR ARTIFICIAL INTELLIGENCE",
+      crNumber: "Commercial Registration (CR): 7051762271",
       privacy: "Privacy Policy",
       terms: "Terms of Service",
       security: "Security",
@@ -209,8 +213,11 @@ export default function Footer({ lang = "en" }: FooterProps) {
 
         {/* Bottom Sub-Footer Bar */}
         <div className="pt-8 border-t border-white/[0.06] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-mono text-center sm:text-start">
-          <div>
-            {t.copyright}
+          <div className="space-y-1.5">
+            <div>{t.copyright}</div>
+            <div className="text-gray-400 font-semibold tracking-wide">
+              {t.legalEntity} — {t.crNumber}
+            </div>
           </div>
 
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-4 sm:gap-6 text-gray-400">
