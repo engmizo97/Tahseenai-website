@@ -30,7 +30,15 @@ export default function Footer({ lang = "en" }: FooterProps) {
         { name: "منصة قدرات — تدريب اختبار القدرات", href: "https://edutahseen.com/qudurat" },
         { name: "منصة تحصيلي — تدريب الاختبار التحصيلي", href: "https://edutahseen.com/tahsili" },
         { name: "منصة بوصلتي — تحديد التخصص الجامعي", href: "https://edutahseen.com/busalati" },
-        { name: "حلول الذكاء الاصطناعي", href: "/#services" },
+          {
+            name: "أفضل منصة قدرات 2026 (المقارنة الشاملة)",
+            href: "https://edutahseen.com/best-qudurat-platform",
+          },
+          {
+            name: "أفضل منصة تحصيلي 2026 (الدليل الشامل)",
+            href: "https://edutahseen.com/best-tahsili-platform",
+          },
+          { name: "حلول الذكاء الاصطناعي", href: "/#services" },
         { name: "أتمتة العمليات", href: "/#services" },
       ],
       colCompany: "عن الشركة",
